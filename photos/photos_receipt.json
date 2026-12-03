@@ -1,0 +1,55 @@
+{
+ "slug": "vintage-press-cafe",
+ "biz": "Vintage Press Caf\u00e9",
+ "matched_name": "Vintage Press Caf\u00e9",
+ "matched_addr": "256 Salmon Brook St, Granby, CT 06035",
+ "fid": "0x89e703005590e25d:0x93d3ee2ed22a418b",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-03T13:18:27-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "bytes": 259482,
+   "w": 900,
+   "h": 675,
+   "sha256": "bc9529fc2c4a08f0"
+  },
+  {
+   "file": "photo-2.jpg",
+   "bytes": 102887,
+   "w": 900,
+   "h": 675,
+   "sha256": "4c8b6c9900802086"
+  },
+  {
+   "file": "photo-3.jpg",
+   "bytes": 82691,
+   "w": 900,
+   "h": 675,
+   "sha256": "ab20a5a5823e69e8"
+  },
+  {
+   "file": "photo-4.jpg",
+   "bytes": 108994,
+   "w": 900,
+   "h": 675,
+   "sha256": "b99c6af45f679278"
+  },
+  {
+   "file": "photo-5.jpg",
+   "bytes": 215973,
+   "w": 900,
+   "h": 675,
+   "sha256": "3a0cf8d270544940"
+  },
+  {
+   "file": "photo-6.jpg",
+   "bytes": 171119,
+   "w": 900,
+   "h": 675,
+   "sha256": "ff32851cf523fc46"
+  }
+ ],
+ "photos_available_on_listing": 6
+}
